@@ -8,7 +8,11 @@ public class Program
 
     public static void Main(string[] args)
     {
-    
+        Console.WriteLine("╔════════════════════════════════════════════════════════════╗");
+        Console.WriteLine("║     PAYMENT PROCESSING SYSTEM - SOLID PRINCIPLES           ║");
+        Console.WriteLine("╚════════════════════════════════════════════════════════════╝");
+
+
         // se van a inicializar las varibles que se van ausar en cada clase
         string userEmail = "saimol@gmail.com";
         
