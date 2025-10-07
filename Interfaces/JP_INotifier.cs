@@ -1,15 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿namespace examen_software_jimenez_pilla.Interfaces;
 
-namespace examen_software_jimenez_pilla.Interfaces
+public interface JP_INotifier
 {
-    internal interface JP_INotifier
-    {
 
-        public void JP_SendNotifier();
+    public void JP_SendNotification(String Message);
 
-    }
 }

@@ -1,5 +1,5 @@
 ﻿using examen_software_jimenez_pilla.Interfaces;
-namespace examen_software_jimenez_pilla.Clases;
+namespace examen_software_jimenez_pilla.Class;
 
 
 public class JP_CardPayment : JP_IPaymentMethod
